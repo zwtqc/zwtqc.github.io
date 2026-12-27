@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>案例｜把评测日常做成工具 · 赵广金</title>
+  <meta name="description" content="用 Python、API 和 AI coding 工具解决评测与标注中的重复工作：事实核查、百科爬虫、配图检查、文本对比、数据报告自动化。">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html" aria-label="赵广金 首页">
+        <span class="brand-mark" aria-hidden="true">赵</span>
+        <span class="brand-text"><strong>赵广金</strong><em>AI 评测 · 运营增长</em></span>
+      </a>
+      <div class="header-actions" style="margin-left:auto"><a class="btn btn-primary btn-small" href="../index.html#contact">聊聊需求</a></div>
+    </div>
+  </header>
+
+  <main id="main" class="case-page">
+    <section class="case-hero">
+      <div class="wrap">
+        <a class="back-link" href="../index.html">← 返回首页</a>
+        <p class="eyebrow">案例 · AI 自动化</p>
+        <h1>让评测和标注团队，少做重复劳动</h1>
+        <p class="case-summary">在评测项目日常里，用 Python、模型 API 和 AI coding 工具把重复动作做成脚本和小工具：事实核查、百科内容采集、配图检查、文本对比、批量统计与报告生成。不是“为了 AI 而 AI”，而是把能自动化、值得自动化的事情先做掉。</p>
+        <div class="case-meta">
+          <span>时间：2024–2025</span>
+          <span>角色：评测项目运营 · 自己动手开发</span>
+          <span>方式：Python / 模型 API / 脚本与小工具</span>
+          <span>性质：项目内落地 · 个人开发</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-body">
+      <div class="wrap">
+        <div class="case-kpis">
+          <div class="case-kpi reveal"><strong>V1–V11</strong><span>事实核查方案迭代</span></div>
+          <div class="case-kpi reveal"><strong>+4</strong><span>示例中机器比人工多发现的错误</span></div>
+          <div class="case-kpi reveal"><strong>1 小时/词条</strong><span>人工逐句核查的基线</span></div>
+          <div class="case-kpi reveal"><strong>10+</strong><span>脚本 / 工具尝试</span></div>
+        </div>
+
+        <section class="case-section reveal">
+          <h2>问题：真正耗人的，往往是“看一眼、复制一下、统计一次”</h2>
+          <ul>
+            <li><strong>事实核查：</strong>一条内容可能有几十甚至上百个角标链接，要逐条打开、比对原文、判断是否支撑结论。</li>
+            <li><strong>百科采集与整理：</strong>需要把词条、段落、图片链接和候选图批量整理成结构化字段，手工复制既慢又容易漏。</li>
+            <li><strong>配图检查：</strong>图片是否清晰、有水印、是否与词条主题相关、该插到哪个段落，靠人工一张张看。</li>
+            <li><strong>统计与报告：</strong>任务量、错题量、准确率、异常 case 需要在多个表格之间合并计算，再整理成汇报文档。</li>
+          </ul>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>我做了什么</h2>
+          <div class="case-grid2">
+            <div class="case-box">
+              <h3>AI 事实核查脚本</h3>
+              <p>用 Python 读取 Excel 任务表，调用大模型 API 判断陈述与引用是否一致；加入重试、速率限制、失败延迟和结果回填。后续从单一模型扩展到可切换 Kimi / DeepSeek，并尝试开启网络搜索、保留来源链接，方便复核。</p>
+            </div>
+            <div class="case-box">
+              <h3>百科采集与字段整理</h3>
+              <p>写脚本批量整理百科词条内容、段落与图片链接；把 JSON 里的图片字段拆分成规范列；对输出格式做机器校验，减少“人眼看着没问题、程序却读不了”的情况。</p>
+            </div>
+            <div class="case-box">
+              <h3>配图判断与文本对比</h3>
+              <p>围绕“图片是否可用 + 应插入哪个段落”，拆解人工判断规则，调用多模态模型试做；同时做 HTML / Markdown 文本对比工具，辅助核查和改写。过程中对比了 Qwen、Gemini 等模型的实际表现。</p>
+            </div>
+            <div class="case-box">
+              <h3>数据报告自动化</h3>
+              <p>把任务量、错题量、准确率等统计做成脚本化流程；把评测进展、交付数据整理成固定结构的表格和报告，降低重复整理成本，也方便项目经理做周报和交付复盘。</p>
+            </div>
+            <div class="case-box">
+              <h3>评测辅助与批量处理</h3>
+              <p>做 JSON 格式校验、图片链接拆分、文本对比、任务量与错题量表格合并、准确率统计；用多模型 API 做小批量自动处理，把“人工逐条点开看”变成“机器先过一遍，人再复核”。</p>
+            </div>
+            <div class="case-box">
+              <h3>流程化而不是一次性脚本</h3>
+              <p>把输入表、字段、输出格式、异常处理和验收方式写清楚；能复用的做成模板，能做成界面的做成小工具。让项目里其他人也能接着用，而不是只在作者机器上能跑。</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>结果与边界</h2>
+          <p>事实核查方案从 V1 迭代到 V11，处理了 429 限流、流式 JSON、空结果、搜索 API 额度等问题；调试到最后确认“代码没问题，是 API 额度用尽”。在示例对比中，机器比人工多发现 4 条错误。人工逐条核查的基线约为 <strong>1 小时/词条</strong>；工具的价值不是“替代人”，而是先让机器过一遍，把人留给规则、判断和异常 case。</p>
+          <div class="case-quote">不是每个想法都能做成产品。配图可用性判断、跨平台数据采集等任务，我做过多次尝试，也遇到过模型不稳定、API 限流、网络和页面防爬等限制；有的任务在验证后停止，有的换模型 / 换路径才跑通。这部分同样是项目经验：<strong>先验证，再投入；能解决再放大。</strong></div>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>用到的工具与方法</h2>
+          <div class="case-grid2">
+            <div class="case-box"><h3>技术栈</h3><p>Python、pandas、requests、Excel、JSON / HTML 处理、模型 API（Kimi、DeepSeek、Qwen、Gemini、Claude 等）、检索 API（秘塔、Tavily）。</p></div>
+            <div class="case-box"><h3>方法</h3><p>先拆人工步骤 → 固化规则 → 小批量试跑 → 看输出和错误率 → 再决定是否放大；保留日志、来源和复核入口。</p></div>
+            <div class="case-box"><h3>交付物</h3><p>可运行脚本 / 插件、输入输出说明、试跑样例、失败处理与人工复核建议。</p></div>
+            <div class="case-box"><h3>适合的团队</h3><p>评测、标注、数据、运营、内容团队——有重复流程、有表格和 API、有人工复核环节。</p></div>
+          </div>
+        </section>
+
+        <div class="case-cta reveal">
+          <div><h3>有重复工作想做成工具？</h3><p>发我一段流程和一份样例，我先判断能不能做、多久、多少钱。</p></div>
+          <a class="btn btn-primary" href="../index.html#contact">先聊 15 分钟 →</a>
+        </div>
+        <p class="case-disclaimer">注：本页描述的是项目中的个人开发与调试记录，数据来自工作文档；涉及前雇主内部系统的细节已做脱敏。合规采集、数据安全和保密要求以项目约定为准。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><strong>赵广金</strong><p>大模型评测 · 数据运营 · AI 提效 · 运营增长</p></div>
+      <nav aria-label="页脚导航"><a href="../index.html#services">服务</a><a href="../index.html#cases">案例</a><a href="../index.html#about">关于</a><a href="../index.html#contact">联系</a></nav>
+      <p class="footer-note">© 2026 赵广金 · 案例数据来自真实项目，已脱敏，仅用于个人能力说明。</p>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="../main.js"></script>
+</body>
+</html>
