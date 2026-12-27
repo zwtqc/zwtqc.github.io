@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>案例｜大模型评测与数据项目管理 · 赵广金</title>
+  <meta name="description" content="2024–2026 年在阿里千问（外包岗）参与大模型评测与数据项目：领域标签 20/117/239、107 个剧本评测、指令遵循、SGS、RM、百科与用户日志分析。">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html" aria-label="赵广金 首页">
+        <span class="brand-mark" aria-hidden="true">赵</span>
+        <span class="brand-text"><strong>赵广金</strong><em>AI 评测 · 运营增长</em></span>
+      </a>
+      <div class="header-actions" style="margin-left:auto"><a class="btn btn-primary btn-small" href="../index.html#contact">聊聊需求</a></div>
+    </div>
+  </header>
+
+  <main id="main" class="case-page">
+    <section class="case-hero">
+      <div class="wrap">
+        <a class="back-link" href="../index.html">← 返回首页</a>
+        <p class="eyebrow">案例 · 大模型评测</p>
+        <h1>把大模型评测，从主观判断做成可复现的交付</h1>
+        <p class="case-summary">2024–2026 年在阿里千问（外包岗）参与标注训练与评测项目：从早期的用户日志、渠道增长，到 SFT、指令遵循、SGS、RM、百科、文创和剧本评测。负责规则、试标、排期、人员管理与质检交付等环节，也自己写脚本做事实核查和数据自动化。</p>
+        <div class="case-meta">
+          <span>时间：2024–2026</span>
+          <span>角色：评测运营 / 项目管理（参与多个项目）</span>
+          <span>协作：带 6 人并引入 12 名新人，管理众包 / 外包协作</span>
+          <span>性质：团队项目 · 已脱敏</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-body">
+      <div class="wrap">
+        <div class="case-kpis">
+          <div class="case-kpi reveal"><strong>20/117/239</strong><span>领域标签（一级 / 二级 / 三级）</span></div>
+          <div class="case-kpi reveal"><strong>107</strong><span>个剧本完成评测交付</span></div>
+          <div class="case-kpi reveal"><strong>83,832</strong><span>条 / 月团队数据交付（2024.10）</span></div>
+          <div class="case-kpi reveal"><strong>85.2%</strong><span>0607 用户日志标注可用率</span></div>
+        </div>
+
+        <section class="case-section reveal">
+          <h2>问题：评测和标注，不只是“找人打分”</h2>
+          <p>大模型效果变化快，同一套标准今天能用、明天就可能不够。项目里同时存在多类任务：SFT 数据要判断通过、改写还是舍弃；RM 要比较两条回答；指令遵循要拆 prompt 与 response；SGS、百科、文创、剧本各有自己的内容标准。</p>
+          <p>如果规则、试标、工期、质量、验收没有对齐，就会出现三种典型问题：<strong>标注员理解不一致、进度不可控、交付给算法的结论不能复现</strong>。这段经历里，我做的主要工作就是把这些“主观判断”变成可以对齐的标准、流程和交付物。</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>我做了什么</h2>
+          <h3>1）评测标准与规则落地</h3>
+          <ul>
+            <li><strong>评测设计：</strong>梳理任务 / 技术 / 数据集分类、Rating 维度与抽检规则；评测集要求满分题、0 分题和无区分度题各控制在 25% 以下。</li>
+            <li><strong>剧本评测：</strong>从内容（语言、情节）和体验（上手度、吸引度）两层设计 6 项评分：流畅度 5%、准确性 5%、完整度 10%、逻辑性 10%、冲突感 20%、上手度 25%、吸引度 25%；输出优质 / 通过 / 不通过三档和交付 SOP。</li>
+            <li><strong>指令遵循：</strong>在 V5 标准上补充 prompt 合理性与 response 指令细节；把判断顺序改为先看指令遵循，再快速核查相关性、准确性、全面性和结构性。</li>
+            <li><strong>RM / RLHF：</strong>梳理 7 类 RM 任务（细粒度打分、数学一致性、答案一致性、多轮构造、指令数据构造、步骤拆解、prompt 改写），明确 6 个维度 1/3/5 分、步骤分和交付字段。</li>
+            <li><strong>SGS / 百科 / 文创：</strong>整理内容框架与标签体系，参与 SGS-PR、百科图片与表格任务。</li>
+          </ul>
+
+          <h3>2）试标、排期和产能</h3>
+          <ul>
+            <li>新任务先试标约 10 条，边标边写规范；老任务按约定抽样试标（如约 50 条），确认没有规则变更后进入正式标注。</li>
+            <li>指令遵循项目：30 条试标、难度分 &gt;5 的任务拆分；把流程从 30 分钟/条拆到 12 分钟 + &lt;18 分钟/条，目标 10,000–50,000 条、3,000+ 条/月、算法验收 95%。</li>
+            <li>结合在线人数和人效做排期：谁标注、谁质检、每人每天多少条、预计什么时候交付；进度和风险每日同步。</li>
+          </ul>
+
+          <h3>3）团队与新人</h3>
+          <ul>
+            <li>2025.02 同时跟百科、图片、表格等 4 个任务：当时团队 6 人，新入职 12 人（10 名众包 + 2 名外包）；自己跟表格任务，并负责培训。</li>
+            <li>新人先试标 10 条，达标后 40 条/天，否则 20 条/天；连续 3 天不达标再汰换；用任务表管理任务、人力、新人 / 老人、质检、人效和交付时间。</li>
+            <li>接手众包人员管理：重新梳理打标逻辑、人员分工和绩效考核。</li>
+          </ul>
+
+          <h3>4）用户研究与标签体系</h3>
+          <ul>
+            <li>负责用户日志分析：全量 / 活跃 / 新增三层取数，清洗、分工、质检、聚合、周报；0607 报告样本 589 条 ID / 110 条 session，ID 可用率 85.2%，模型意图判定 83.85%（session 96.65%）。</li>
+            <li>从 0 搭领域标签体系：综合行业标准、竞品分类和试标数据，经过 3 轮试标迭代，做到一级 20、二级 117、三级 239。</li>
+            <li>做渠道增长：261 个网站筛选到 47 个意向，34 个免费入驻、21 个上线；设计推广大使方案、分级佣金与分销政策，做豆包促活调研和 SEO 建议。</li>
+          </ul>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>结果</h2>
+          <div class="case-grid2">
+            <div class="case-box"><h3>交付规模（团队 / 项目口径）</h3><p>2024.10 月完成 83,832 条数据、人均 15.3 分钟/条；SGS 4,964 条全部下发、已交付 2,000；RM 双周细粒度 800、多轮 1,000、一致性 12,946。</p></div>
+            <div class="case-box"><h3>评测与标签</h3><p>剧本项目完成 107 个剧本评测交付（人设 35、独立 72），5 个可用人设、18 个关系标签覆盖率 100%；领域标签做到 20 / 117 / 239；0607 日志分析样本 589 条 ID / 110 条 session。</p></div>
+            <div class="case-box"><h3>产能与质量</h3><p>指令遵循目标 10,000–50,000 条、3,000+ 条/月、算法验收 95%；拆分子任务后人效从 30 分钟/条降到 12 分钟 + &lt;18 分钟/条；新任务抽验约 50%、旧任务 10–20%。</p></div>
+            <div class="case-box"><h3>团队与新人</h3><p>带 6 人并引入 12 名新人；用“试标—人效—汰换”管理新人质量；接手众包人员管理，梳理分工与绩效考核。</p></div>
+          </div>
+          <p class="case-disclaimer" style="border-top:none;padding-top:8px;margin-top:8px">以上数字均来自项目文档 / 周报，团队口径已标注；不把团队数据写成个人独立成果。</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>可复用的交付清单</h2>
+          <div class="case-grid2">
+            <div class="case-box"><h3>评测方案与规范</h3><p>评测目标、题型 / 维度、评分 Rubric、GSB / 绝对分规则、风险与边界说明。</p></div>
+            <div class="case-box"><h3>试标与质检</h3><p>试标包、问题清单、抽检规则、返修记录、共性问题培训材料。</p></div>
+            <div class="case-box"><h3>数据与报告</h3><p>标注数据、评测数据、badcase 清单、结论报告、交付记录。</p></div>
+            <div class="case-box"><h3>项目运营</h3><p>需求池、排期表、每日进度、周报 / 月报、团队分工与考核表。</p></div>
+          </div>
+        </section>
+
+        <section class="case-section reveal">
+          <h2>这个案例里，我的角色边界</h2>
+          <p>这是<strong>团队项目</strong>。我参与并负责评测 / 标注项目的规则、试标、排期、人员管理、质量与交付等环节；模型训练、算法决策和最终产品上线由算法 / 产品团队完成。部分文档是团队协作资料（如周报、月报、他人交接表），本页只在能确认个人负责的地方使用“我”，其他均标为团队 / 项目口径。涉及前雇主的数据已做脱敏，仅用于说明个人项目经验。</p>
+        </section>
+
+        <div class="case-cta reveal">
+          <div><h3>你有评测或标注项目要落地？</h3><p>可以先发一段需求或一份样例，我先判断能不能接、怎么试做。</p></div>
+          <a class="btn btn-primary" href="../index.html#contact">先聊 15 分钟 →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><strong>赵广金</strong><p>大模型评测 · 数据运营 · AI 提效 · 运营增长</p></div>
+      <nav aria-label="页脚导航"><a href="../index.html#services">服务</a><a href="../index.html#cases">案例</a><a href="../index.html#about">关于</a><a href="../index.html#contact">联系</a></nav>
+      <p class="footer-note">© 2026 赵广金 · 案例数据来自真实项目，已脱敏，仅用于个人能力说明。</p>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="../main.js"></script>
+</body>
+</html>
